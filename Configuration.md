@@ -1,4 +1,4 @@
-  [Before anything read this article on how to enable developer mode in discord](https://www.howtogeek.com/714348/how-to-enable-or-disable-developer-mode-on-discord/)
+  [Before anything read this article on how to enable developer mode in discord](https://github.com/CmdrJane/Discordium/wiki/Enabling-developer-mode-in-discord)
   
   After enabling developer mode you will be able to copy ids of  discord channels and servers
 
