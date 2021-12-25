@@ -23,4 +23,3 @@ Go to your application >> Select bot tab >> scroll down to privileged gateway in
 
 Go to your application >> select bot tab >> under token section click "copy"
 
-![](https://i.imgur.com/F0Blpk1.png)
