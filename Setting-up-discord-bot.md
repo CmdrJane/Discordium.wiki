@@ -12,3 +12,9 @@ Bot also requires Privileged Gateway Intents - GUILD_MEMBERS to be enabled
 Image of required permissions below
 
 ![](https://i.imgur.com/4cTD425.png)
+
+**Enabling Intents**
+
+Go to your application >> Select bot tab >> scroll down to privileged gateway intents and enable Server Members Intent (GUILD_MEMBERS)
+
+![](blob:https://imgur.com/f5984ff8-d73f-40ee-8618-954ab441e53a)
