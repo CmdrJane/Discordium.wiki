@@ -1,4 +1,5 @@
 [Read this guide on how to setup app and discord bot](https://discordpy.readthedocs.io/en/stable/discord.html)
+## Permissions
 
 Required bot permissions:
 1. Manage Channels
@@ -19,7 +20,7 @@ Go to your application >> Select bot tab >> scroll down to privileged gateway in
 
 ![](https://i.imgur.com/bn2hfJ1.png)
 
-**Obtaining Bot Token**
+## Obtaining Bot Token
 
 Go to your application >> select bot tab >> under token section click "copy"
 
