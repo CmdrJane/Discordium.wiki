@@ -13,7 +13,7 @@ Image of required permissions below
 
 ![](https://i.imgur.com/4cTD425.png)
 
-**Enabling Intents**
+## Enabling Intents
 
 Go to your application >> Select bot tab >> scroll down to privileged gateway intents and enable Server Members Intent (GUILD_MEMBERS)
 
