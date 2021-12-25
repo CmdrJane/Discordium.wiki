@@ -1,6 +1,6 @@
 [Read this guide on how to setup app and discord bot](https://discordpy.readthedocs.io/en/stable/discord.html)
 
-Requires bot permissions:
+Required bot permissions:
 1. Manage Channels
 2. Manage Webhooks
 3. Read Messages/View Channels
