@@ -18,3 +18,9 @@ Image of required permissions below
 Go to your application >> Select bot tab >> scroll down to privileged gateway intents and enable Server Members Intent (GUILD_MEMBERS)
 
 ![](https://i.imgur.com/bn2hfJ1.png)
+
+**Obtaining Bot Token**
+
+Go to your application >> select bot tab >> under token section click "copy"
+
+![](https://i.imgur.com/F0Blpk1.png)
