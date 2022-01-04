@@ -22,7 +22,7 @@
 
   "enableAccountLinking" - if account linking should be enabled
 
-  "forceLinking" - if force linking should be enabled. if enabled players will have to link their before they will be able to play on server
+  "forceLinking" - if force linking should be enabled. if enabled players will have to link their accounts before they will be able to play on server
 
   "useDiscordData" - if webhooks should use discord name and avatars of linked players. Works only if accountLinking and webhooks enabled
 
